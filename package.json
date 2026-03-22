@@ -1,0 +1,32 @@
+{
+  "name": "tribbles",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node .output/server/index.mjs",
+    "dev": "vite dev",
+    "build": "vite build && tsc --noEmit",
+    "preview": "vite preview",
+    "format": "biome format"
+  },
+  "dependencies": {
+    "@tanstack/react-router": "^1.168.2",
+    "@tanstack/react-start": "^1.167.3",
+    "nitro": "3.0.260311-beta",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "srvx": "^0.11.12",
+    "tailwindcss": "^4.2.2",
+    "tailwind-merge": "^2.6.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.8",
+    "@tailwindcss/vite": "^4.2.2",
+    "@types/node": "^22.19.15",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.1"
+  }
+}
